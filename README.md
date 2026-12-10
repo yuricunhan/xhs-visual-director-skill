@@ -226,3 +226,17 @@ Skill 不会立刻生成完整方案，而是先问 10 个问题，帮助明确�
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=ziguishian/xhs-visual-director-skill&type=Date)](https://www.star-history.com/#ziguishian/xhs-visual-director-skill&Date)
+
+
+## Examples
+
+Check out the `examples/` directory for real-world usage:
+
+| Example | Description |
+|---------|-------------|
+| [basic-client](examples/basic-client) | Minimal REST client usage |
+| [spring-boot](examples/spring-boot) | Full Spring Boot integration |
+| [batch-processor](examples/batch-processor) | Async processing with queues |
+| [kubernetes](examples/kubernetes) | Helm chart + manifests |
+
+All examples are runnable: `cd examples/<dir> && ./mvnw spring-boot:run`
